@@ -1,0 +1,587 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.vendor }}",
+            "text_style": "uppercase"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "caption": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.metafields.descriptors.subtitle.value }}",
+            "text_style": "subtitle"
+          }
+        },
+        "judge_me_reviews_preview_badge_jcE4Dz": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "custom_liquid_GpCjGk": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{%- render 'product-stock-alert' -%}"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": false
+          }
+        },
+        "collapsible-row-0": {
+          "type": "collapsible_tab",
+          "disabled": true,
+          "settings": {
+            "heading": "Materials",
+            "icon": "leather",
+            "content": "",
+            "page": ""
+          }
+        },
+        "collapsible-row-1": {
+          "type": "collapsible_tab",
+          "disabled": true,
+          "settings": {
+            "heading": "Shipping & Returns",
+            "icon": "truck",
+            "content": "",
+            "page": ""
+          }
+        },
+        "collapsible-row-2": {
+          "type": "collapsible_tab",
+          "disabled": true,
+          "settings": {
+            "heading": "Dimensions",
+            "icon": "ruler",
+            "content": "",
+            "page": ""
+          }
+        },
+        "collapsible-row-3": {
+          "type": "collapsible_tab",
+          "disabled": true,
+          "settings": {
+            "heading": "Care Instructions",
+            "icon": "heart",
+            "content": "",
+            "page": ""
+          }
+        },
+        "share": {
+          "type": "share",
+          "disabled": true,
+          "settings": {
+            "share_label": "Share"
+          }
+        },
+        "icon_with_text_KyMaYQ": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "horizontal",
+            "icon_1": "heart",
+            "image_1": "shopify://shop_images/shipping-icon.svg",
+            "heading_1": "<strong>Shipping for just $80</strong>",
+            "icon_2": "return",
+            "image_2": "shopify://shop_images/warranty-icon.svg",
+            "heading_2": "<strong>Warranty</strong>",
+            "icon_3": "truck",
+            "image_3": "shopify://shop_images/quality-assurance-test.webp",
+            "heading_3": "<strong>20+ Quality Standards Checklist</strong>"
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "caption",
+        "judge_me_reviews_preview_badge_jcE4Dz",
+        "variant_picker",
+        "description",
+        "price",
+        "custom_liquid_GpCjGk",
+        "quantity_selector",
+        "buy_buttons",
+        "collapsible-row-0",
+        "collapsible-row-1",
+        "collapsible-row-2",
+        "collapsible-row-3",
+        "share",
+        "icon_with_text_KyMaYQ"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "",
+        "media_size": "large",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "mobile_thumbnails": "hide",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 12
+      }
+    },
+    "product_specifications_scrubber_XP6ehU": {
+      "type": "product-specifications-scrubber",
+      "blocks": {
+        "specification_CDLDaK": {
+          "type": "specification",
+          "settings": {
+            "spec_label": "Cleaning Path",
+            "spec_value": "{{ product.metafields.custom.cleaning_path.value }}"
+          }
+        },
+        "specification_QA77jN": {
+          "type": "specification",
+          "settings": {
+            "spec_label": "Brush Diameter",
+            "spec_value": "{{ product.metafields.custom.brush_diameter.value }}"
+          }
+        },
+        "specification_83iwU6": {
+          "type": "specification",
+          "settings": {
+            "spec_label": "Estimated Run Time",
+            "spec_value": "{{ product.metafields.custom.estimated_run_time.value }}"
+          }
+        },
+        "specification_wbTNaU": {
+          "type": "specification",
+          "settings": {
+            "spec_label": "Pad Pressure",
+            "spec_value": "{{ product.metafields.custom.pad_pressure.value }}"
+          }
+        },
+        "specification_By8b7t": {
+          "type": "specification",
+          "settings": {
+            "spec_label": "Battery",
+            "spec_value": "{{ product.metafields.custom.battery.value }}"
+          }
+        },
+        "specification_NwJUhg": {
+          "type": "specification",
+          "settings": {
+            "spec_label": "Brush Motor",
+            "spec_value": "{{ product.metafields.custom.brush_motor.value }}"
+          }
+        },
+        "specification_mUharU": {
+          "type": "specification",
+          "settings": {
+            "spec_label": "Vacuum Motor",
+            "spec_value": "{{ product.metafields.custom.vacuum_motor.value }}"
+          }
+        },
+        "specification_wL3VMj": {
+          "type": "specification",
+          "settings": {
+            "spec_label": "Solution Tank Capacity",
+            "spec_value": "{{ product.metafields.custom.solution_tank_capacity.value }}"
+          }
+        },
+        "specification_iFdmwy": {
+          "type": "specification",
+          "settings": {
+            "spec_label": "Recovery Tank Capacity",
+            "spec_value": "{{ product.metafields.custom.recovery_tank_capacity.value }}"
+          }
+        },
+        "specification_wHb8jf": {
+          "type": "specification",
+          "settings": {
+            "spec_label": "Squeegee Width",
+            "spec_value": "{{ product.metafields.custom.squeegee_width.value }}"
+          }
+        },
+        "specification_eUPzXX": {
+          "type": "specification",
+          "settings": {
+            "spec_label": "Estimated Coverage",
+            "spec_value": "{{ product.metafields.custom.estimated_coverage.value }}"
+          }
+        },
+        "specification_tGRCLx": {
+          "type": "specification",
+          "settings": {
+            "spec_label": "Weight",
+            "spec_value": "{{ product.metafields.custom.weight.value }}"
+          }
+        },
+        "specification_rEDzrY": {
+          "type": "specification",
+          "settings": {
+            "spec_label": "Charger",
+            "spec_value": "{{ product.metafields.custom.charger.value }}"
+          }
+        }
+      },
+      "block_order": [
+        "specification_CDLDaK",
+        "specification_QA77jN",
+        "specification_83iwU6",
+        "specification_wbTNaU",
+        "specification_By8b7t",
+        "specification_NwJUhg",
+        "specification_mUharU",
+        "specification_wL3VMj",
+        "specification_iFdmwy",
+        "specification_wHb8jf",
+        "specification_eUPzXX",
+        "specification_tGRCLx",
+        "specification_rEDzrY"
+      ],
+      "settings": {
+        "title": "Product Specifications",
+        "heading_size": "h1",
+        "section_color_scheme": ""
+      }
+    },
+    "multirow_EXrAQK": {
+      "type": "multirow",
+      "blocks": {
+        "row_Qnkhdh": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/CleanRider26--Mattias.jpg",
+            "caption": "Comfortable Seat",
+            "heading": "Efficient cleaning, reduced fatigue",
+            "text": "<p>The Scrubo RideClean 26 ride-on floor scrubber is designed to reduce strain and fatigue, offering operators a comfortable alternative to walking long distances behind a traditional scrubber. Ideal for maximizing efficiency, this machine is both economical and highly effective over extended use, making it a valuable investment for long-term cleaning needs. With its compact and maneuverable design, the Scrubo RideClean 26 easily navigates narrow aisles and tight spaces while still delivering powerful cleaning performance across large areas. Simple to operate, it helps maintain operator energy and productivity throughout the entire cleaning process.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_yTjYyD": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/CleanRider26--Cockpit.jpg",
+            "caption": "Built to last",
+            "heading": "Simple Controls, Reliable Performance",
+            "text": "<p>The CleanRider 26 is designed with classic analog controls that are conveniently positioned for quick access and clear visibility. Its durable cockpit is user-friendly, straightforward to operate, and easy to master. Key features include a key switch for powering the machine on and off, dedicated controls for the brush and vacuum motors, and a speed selector for optimal performance.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_jFRMtN": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/large_coverage.jpg",
+            "caption": "Highly Effective",
+            "heading": "Massive Area Coverage",
+            "text": "<p>The Scrubo CleanRider 26 can clean an impressive area of 40,000 square feet, equivalent to roughly the size of eight  tennis courts. This expansive coverage means it's ideal for large areas such as airports, sports venues, warehouses, parking lots, or commercial spaces. With this capability, you can maintain cleanliness across vast areas with ease.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_Qw7Pgi": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/scrubo_squeegee.jpg",
+            "caption": "High Capacity Clean",
+            "heading": "Maximizing Efficiency",
+            "text": "<p>The CleanRider's 26\" cleaning path and 113 Litre capacity Recovery Tank means you can confidently cover large area without stopping. A 180Ah battery system keeps the CleanRider 26 going the distance.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_gbrfGR": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/front_lights.jpg",
+            "caption": "Safety",
+            "heading": "Highly Visible",
+            "text": "<p>The CleanRider 26 is fitted with dual LED lights, an amber signal light and audible sound warnings. Built to be highly visible while in operation. </p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "row_Qnkhdh",
+        "row_yTjYyD",
+        "row_jFRMtN",
+        "row_Qw7Pgi",
+        "row_gbrfGR"
+      ],
+      "settings": {
+        "image_height": "adapt",
+        "desktop_image_width": "medium",
+        "heading_size": "h1",
+        "text_style": "body",
+        "button_style": "secondary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_layout": "alternate-left",
+        "section_color_scheme": "",
+        "row_color_scheme": "",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_mDArHB": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_z4rjjE": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/brush.jpg",
+            "title": "Brush",
+            "text": "<p>2 x 13\" brushes for hard or uneven floors</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_mr7Mjx": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/16inPin-PadBundle-1-v2.jpg",
+            "title": "Pad Driver / Pad",
+            "text": "<p>2 x 13\" Inch Pad Drivers and 2 x 13\" Pads (This month special)</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_TaQJP3": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/NX500_Charger_-_2.jpg",
+            "title": "Charger",
+            "text": "<p>24V Smart Charger | ETL Certified</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_z4rjjE",
+        "column_mr7Mjx",
+        "column_TaQJP3"
+      ],
+      "settings": {
+        "title": "What's Included",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "blocks_8Nxrkz": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_2fd9577_mtr7UT": {
+          "type": "ai_gen_block_2fd9577",
+          "settings": {
+            "title_text": "Frequently Asked Questions",
+            "title_color": "#121212",
+            "font_size": 36,
+            "desktop_width_percent": 100
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_2fd9577_mtr7UT"
+      ],
+      "name": "Custom H1 title",
+      "settings": {}
+    },
+    "179200125824519357": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_product_faqs_YgRzC7": {
+          "type": "shopify://apps/judge-me-reviews/blocks/product_faqs/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "widget_type": "accordion",
+            "container_style": "card",
+            "card_color": "#f9f9f9",
+            "chevron_button_shape": "round",
+            "question_text_size": "medium",
+            "answer_text_size": "medium",
+            "corner_styling": "soft",
+            "text_color": "#000000",
+            "lighter_text_color": "#7b7b7b",
+            "badge_color": "#f9f9f9",
+            "active_badge_color": "#e0e0e0",
+            "badge_text_color": "#000000",
+            "max_width": 760,
+            "heading_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_product_faqs_YgRzC7"
+      ],
+      "custom_css": [
+        ".jdgm-product-faqs-widget {max-width: none !important;}",
+        ".jm-cluster.jm-faq-widget__disclaimer {display: none;}"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "multicolumn_KXTfqJ": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_MFHiwn": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>CleanRider 26 Owners Manual</strong>",
+            "text": "<p>Please download the most recent owner's guide, including initial assembly instructions, safety precautions, machine operation guidelines, storage recommendations, maintenance procedures, and troubleshooting tips.</p>",
+            "link_label": "Download",
+            "link": "https://cdn.shopify.com/s/files/1/0850/3125/6386/files/Scrubo-CleanRider-26-Owners-Manual-EN-FR.pdf?v=1793823782"
+          }
+        },
+        "column_XjiyBb": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Support at every step</strong>",
+            "text": "<p>If you experience any issues with your floor scrubbers or require technical assistance, our dedicated support team is here to help.</p><p>Please feel free to reach out to us by email or call us directly at <strong>1-866-700-2023</strong>.</p><p>Looking for service in your area? <a href=\"https://scrubo.ca/pages/local-service\" target=\"_blank\" title=\"https://scrubo.ca/pages/local-service\">Click here</a> to find a local service provider near you.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_7jRrAi": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Parts and consumables</strong>",
+            "text": "<p>We aim to maintain a selection of essential spare parts to keep your scrubber running smoothly. Check out our <a href=\"https://scrubo.ca/collections/replacement-parts\" target=\"_blank\" title=\"https://scrubo.ca/collections/replacement-parts\">spare parts list here</a>. If you can't find the part you need, simply email us a photo of the required part, and we'll get back to you promptly.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_MFHiwn",
+        "column_XjiyBb",
+        "column_7jRrAi"
+      ],
+      "settings": {
+        "title": "Support",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "1734561048fd4cc682": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_M8VMMW": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_M8VMMW"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "custom_liquid_z44LdP": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "{%- render 'product-videos' -%}",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "columns_mobile": "2",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    }
+  },
+  "order": [
+    "main",
+    "product_specifications_scrubber_XP6ehU",
+    "multirow_EXrAQK",
+    "multicolumn_mDArHB",
+    "blocks_8Nxrkz",
+    "179200125824519357",
+    "multicolumn_KXTfqJ",
+    "1734561048fd4cc682",
+    "custom_liquid_z44LdP",
+    "related-products"
+  ]
+}
