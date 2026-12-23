@@ -288,7 +288,7 @@
             "image": "shopify://shop_images/CleanRider26--Mattias.jpg",
             "caption": "Comfortable Seat",
             "heading": "Efficient cleaning, reduced fatigue",
-            "text": "<p>The Scrubo RideClean 26 ride-on floor scrubber is designed to reduce strain and fatigue, offering operators a comfortable alternative to walking long distances behind a traditional scrubber. Ideal for maximizing efficiency, this machine is both economical and highly effective over extended use, making it a valuable investment for long-term cleaning needs. With its compact and maneuverable design, the Scrubo RideClean 26 easily navigates narrow aisles and tight spaces while still delivering powerful cleaning performance across large areas. Simple to operate, it helps maintain operator energy and productivity throughout the entire cleaning process.</p>",
+            "text": "<p>The Scrubo CleanRider 30 ride-on floor scrubber is designed to reduce strain and fatigue, offering operators a comfortable alternative to walking long distances behind a traditional scrubber. Ideal for maximizing efficiency, this machine is both economical and highly effective over extended use, making it a valuable investment for long-term cleaning needs.Simple to operate, it helps maintain operator energy and productivity throughout the entire cleaning process.</p>",
             "button_label": "",
             "button_link": ""
           }
@@ -299,7 +299,7 @@
             "image": "shopify://shop_images/CleanRider26--Cockpit.jpg",
             "caption": "Built to last",
             "heading": "Simple Controls, Reliable Performance",
-            "text": "<p>The CleanRider 26 is designed with classic analog controls that are conveniently positioned for quick access and clear visibility. Its durable cockpit is user-friendly, straightforward to operate, and easy to master. Key features include a key switch for powering the machine on and off, dedicated controls for the brush and vacuum motors, and a speed selector for optimal performance.</p>",
+            "text": "<p>The CleanRider 30 is designed with classic analog controls that are conveniently positioned for quick access and clear visibility. Its durable cockpit is user-friendly, straightforward to operate, and easy to master. Key features include a key switch for powering the machine on and off, dedicated controls for the brush and vacuum motors, and a speed selector for optimal performance.</p>",
             "button_label": "",
             "button_link": ""
           }
@@ -310,7 +310,7 @@
             "image": "shopify://shop_images/large_coverage.jpg",
             "caption": "Highly Effective",
             "heading": "Massive Area Coverage",
-            "text": "<p>The Scrubo CleanRider 26 can clean an impressive area of 40,000 square feet, equivalent to roughly the size of eight  tennis courts. This expansive coverage means it's ideal for large areas such as airports, sports venues, warehouses, parking lots, or commercial spaces. With this capability, you can maintain cleanliness across vast areas with ease.</p>",
+            "text": "<p>The Scrubo CleanRider 60 can clean an impressive area of 60,000-80,000 square feet, equivalent to roughly the size of a dozen tennis courts. This expansive coverage means it's ideal for large areas such as airports, sports venues, warehouses, parking lots, or commercial spaces. With this capability, you can maintain cleanliness across vast areas with ease.</p>",
             "button_label": "",
             "button_link": ""
           }
@@ -321,7 +321,7 @@
             "image": "shopify://shop_images/scrubo_squeegee.jpg",
             "caption": "High Capacity Clean",
             "heading": "Maximizing Efficiency",
-            "text": "<p>The CleanRider's 26\" cleaning path and 113 Litre capacity Recovery Tank means you can confidently cover large area without stopping. A 180Ah battery system keeps the CleanRider 26 going the distance.</p>",
+            "text": "<p>The CleanRider's 31.5\" cleaning path and 130 Litre capacity Recovery Tank means you can confidently cover large area without stopping. A 200Ah battery system keeps the CleanRider 30 going the distance.</p>",
             "button_label": "",
             "button_link": ""
           }
@@ -332,7 +332,7 @@
             "image": "shopify://shop_images/front_lights.jpg",
             "caption": "Safety",
             "heading": "Highly Visible",
-            "text": "<p>The CleanRider 26 is fitted with dual LED lights, an amber signal light and audible sound warnings. Built to be highly visible while in operation. </p>",
+            "text": "<p>The CleanRider 30 is fitted with dual LED lights, an amber signal light and audible sound warnings. Built to be highly visible while in operation.&nbsp;</p>",
             "button_label": "",
             "button_link": ""
           }
@@ -369,7 +369,7 @@
           "settings": {
             "image": "shopify://shop_images/brush.jpg",
             "title": "Brush",
-            "text": "<p>2 x 13\" brushes for hard or uneven floors</p>",
+            "text": "<p>2 x 16\" brushes for hard or uneven floors</p>",
             "link_label": "",
             "link": ""
           }
@@ -379,7 +379,7 @@
           "settings": {
             "image": "shopify://shop_images/16inPin-PadBundle-1-v2.jpg",
             "title": "Pad Driver / Pad",
-            "text": "<p>2 x 13\" Inch Pad Drivers and 2 x 13\" Pads (This month special)</p>",
+            "text": "<p>2 x 16\" Inch Pad Drivers and 2 x 16\" Pads (This month special)</p>",
             "link_label": "",
             "link": ""
           }
@@ -477,10 +477,10 @@
         "column_MFHiwn": {
           "type": "column",
           "settings": {
-            "title": "<strong>CleanRider 26 Owners Manual</strong>",
+            "title": "<strong>CleanRider 30 Owners Manual</strong>",
             "text": "<p>Please download the most recent owner's guide, including initial assembly instructions, safety precautions, machine operation guidelines, storage recommendations, maintenance procedures, and troubleshooting tips.</p>",
             "link_label": "Download",
-            "link": "https://cdn.shopify.com/s/files/1/0850/3125/6386/files/Scrubo-CleanRider-26-Owners-Manual-EN-FR.pdf?v=1793823782"
+            "link": ""
           }
         },
         "column_XjiyBb": {
